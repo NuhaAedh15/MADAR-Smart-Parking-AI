@@ -1,12 +1,12 @@
 
-# 🚁 MADAR | مدار
+# MADAR | مدار
 ### AI-Powered Drone-Based Smart Parking & Mobility Management
 
 MADAR is an AI-powered smart parking prototype combining drone technology, computer vision, automatic license plate recognition, and interactive monitoring interfaces to address large-scale parking challenges inspired by Expo 2030 Riyadh and Saudi Vision 2030.
 
 ---
 
-## 🌐 Live Interactive Demonstrations
+## Live Interactive Demonstrations
 
 Explore MADAR directly in your browser — no installation required.
 
@@ -20,7 +20,7 @@ Explore MADAR directly in your browser — no installation required.
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 Large-scale events introduce significant parking challenges, including difficulty locating vehicles, improper parking, congestion, and limited visibility across extensive parking areas.
 
@@ -28,7 +28,7 @@ MADAR explores an intelligent approach to these challenges through aerial monito
 
 The system combines vehicle detection, license plate detection, optical character recognition, and vehicle tracking with operator-facing and visitor-facing interfaces.
 
-## 🎯 Project Objectives
+## Project Objectives
 
 - Improve parking visibility across large event areas.
 - Detect vehicles and license plates using computer vision.
@@ -40,7 +40,7 @@ The system combines vehicle detection, license plate detection, optical characte
 
 ---
 
-## ✨ Key Features
+## Key Features
 
 ### Operator Command Center
 
@@ -70,7 +70,7 @@ The system combines vehicle detection, license plate detection, optical characte
 
 ---
 
-## 🏗️ System Architecture
+## System Architecture
 
 ```mermaid
 flowchart TD
@@ -91,7 +91,7 @@ The diagram represents the proposed system architecture. The publicly available 
 
 ---
 
-## 🧠 AI Technologies
+## AI Technologies
 
 | Technology | Purpose |
 |---|---|
@@ -107,7 +107,7 @@ The diagram represents the proposed system architecture. The publicly available 
 
 ---
 
-## 📊 Model Evaluation Results
+## Model Evaluation Results
 
 The following results were reported during prototype development.
 
@@ -126,7 +126,7 @@ The reported results do not establish performance under real-world Expo operatin
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```text
 MADAR-Smart-Parking-AI/
@@ -154,7 +154,7 @@ MADAR-Smart-Parking-AI/
 
 ---
 
-## 🔬 AI Development and Evaluation
+## AI Development and Evaluation
 
 The repository includes:
 
@@ -171,7 +171,7 @@ The repository includes:
 - [License Plate Detection](MADAR-license-plate-final.ipynb)
 - [Model Evaluation](MADAR_All_Models_Evaluation.ipynb)
 
-## 📚 Datasets
+## Datasets
 
 The project uses vehicle and license plate datasets for model development and evaluation, including European license plate data.
 
@@ -181,7 +181,7 @@ Reproducing the model evaluations requires obtaining the appropriate datasets an
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Explore the Web Prototypes
 
@@ -209,7 +209,7 @@ The web interfaces can be explored without running the AI models.
 
 ---
 
-## 👥 Project Team
+##  Project Team
 
 MADAR was developed collaboratively during the Tuwaiq Academy Drone Bootcamp.
 
@@ -229,7 +229,7 @@ I worked on presenting complex parking and vehicle information through an access
 
 ---
 
-## ⚠️ Project Status and Limitations
+## Project Status and Limitations
 
 MADAR is a research and demonstration prototype, not a production-ready parking management system.
 
@@ -242,7 +242,7 @@ MADAR is a research and demonstration prototype, not a production-ready parking 
 
 ---
 
-## 🔮 Future Development
+## Future Development
 
 - Live drone video and telemetry integration.
 - Real-time AI inference and dashboard communication.
