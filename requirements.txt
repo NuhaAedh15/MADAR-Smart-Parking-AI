@@ -1,0 +1,12 @@
+ultralytics==8.4.174
+paddlepaddle==3.2.2
+paddleocr==3.3.2
+opencv-python
+numpy
+pandas
+torch
+matplotlib
+Pillow
+PyYAML
+kagglehub
+ipython
