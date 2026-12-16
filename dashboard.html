@@ -470,17 +470,17 @@ Your browser does not support HTML5 video.
     </div>
 
     <label data-i18n="cardholder">Cardholder Name</label>
-    <input class="pay-input" type="text" placeholder="Name on card">
+    <input class="pay-input" type="text" value="DEMO USER" readonly autocomplete="off">
     <label data-i18n="card_number">Card Number</label>
-    <input class="pay-input card-number" type="text" inputmode="numeric" maxlength="19" placeholder="0000 0000 0000 0000">
+    <input class="pay-input card-number" type="text" inputmode="numeric" maxlength="19" value="0000 0000 0000 0000" readonly autocomplete="off">
     <div class="pay-fields">
-      <div><label data-i18n="expiry">Expiry</label><input class="pay-input" type="text" maxlength="5" placeholder="MM/YY"></div>
-      <div><label>CVV</label><input class="pay-input" type="password" inputmode="numeric" maxlength="3" placeholder="123"></div>
+      <div><label data-i18n="expiry">Expiry</label><input class="pay-input" type="text" maxlength="5" value="12/30" readonly autocomplete="off"></div>
+      <div><label>CVV</label><input class="pay-input" type="password" inputmode="numeric" maxlength="3" value="000" readonly autocomplete="off"></div>
     </div>
   </div>
 </div>
 
-<button class="secure-pay" id="payBtn">Pay SAR 17.25</button>
+<button class="secure-pay" id="payBtn">Simulate SAR 17.25</button><p class="payment-demo-note">Demo only — no real payments. / محاكاة فقط — لا يوجد دفع حقيقي.</p>
 
  </section> </aside> </section> 
 <section class="card analytics-panel" id="analyticsSection">
@@ -540,8 +540,8 @@ function updatePricing() {
 
   if (payButton) {
     payButton.textContent = document.documentElement.lang === 'ar'
-      ? `دفع SAR ${total.toFixed(2)}`
-      : `Pay SAR ${total.toFixed(2)}`;
+      ? `محاكاة SAR ${total.toFixed(2)}`
+      : `Simulate SAR ${total.toFixed(2)}`;
   }
 }
 
