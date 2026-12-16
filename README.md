@@ -109,7 +109,7 @@ The diagram represents the proposed system architecture. The publicly available 
 
 ## Model Evaluation Results
 
-The following results were reported during prototype development.
+The following results were reported during prototype development (team presentation and development records). The vehicle notebook includes the training run and a chart of the reported values. The plate detection and OCR values are historical team-reported metrics, not independently reproduced by the notebooks currently published here.
 
 | Model | Evaluation Metric | Reported Result |
 |---|---|---:|
@@ -148,6 +148,7 @@ MADAR-Smart-Parking-AI/
 ├── index.html
 ├── dashboard.html
 ├── mobile.html
+├── requirements.txt
 ├── README.md
 └── .gitignore
 ```
@@ -159,7 +160,7 @@ MADAR-Smart-Parking-AI/
 The repository includes:
 
 - Vehicle detection training notebook.
-- License plate detection and dataset preparation notebook.
+- License plate dataset exploration notebook (not a complete training pipeline).
 - Model evaluation notebook.
 - Trained vehicle detection weights.
 - Trained license plate detection weights.
@@ -168,12 +169,12 @@ The repository includes:
 ### Notebooks
 
 - [Vehicle Detection](MADAR_vehicle_final.ipynb)
-- [License Plate Detection](MADAR-license-plate-final.ipynb)
+- [License Plate Dataset Exploration](MADAR-license-plate-final.ipynb) (OpenALPR sample images; not detector training)
 - [Model Evaluation](MADAR_All_Models_Evaluation.ipynb)
 
 ## Datasets
 
-The project uses vehicle and license plate datasets for model development and evaluation, including European license plate data.
+The vehicle training notebook uses the [CARPK YOLO dataset](https://www.kaggle.com/datasets/huynhphucthinh/carpk-yolo). The plate exploration notebook previews US plate images from the [OpenALPR benchmarks](https://github.com/openalpr/benchmarks). The evaluation notebook lists candidate Saudi plate datasets and an aerial vehicle dataset; these are suggested evaluation sources, not evidence of completed independent testing.
 
 Raw datasets are not included in this repository due to their size and potential redistribution restrictions.
 
@@ -206,6 +207,12 @@ http://localhost:8000/
 The 3D website requires an internet connection to load external libraries and fonts.
 
 The web interfaces can be explored without running the AI models.
+
+### Evaluate the AI models
+
+Open [MADAR_All_Models_Evaluation.ipynb](MADAR_All_Models_Evaluation.ipynb) in Google Colab. Follow its setup instructions, upload the model files (or a ZIP of `Models/`), and supply independently labeled test datasets and class mappings. For OCR, provide ground-truth plate transcripts. The notebook exports evaluation metrics and dataset manifests; tracking performance is not evaluated.
+
+`requirements.txt` documents the Python dependencies used for AI experimentation; the evaluation notebook manages its own Colab setup. The vehicle training notebook also requires its original starting checkpoint (`best.pt`) and GPU runtime. The complete original plate training workflow and original training datasets are not included, so exact retraining is not currently reproducible from this repository alone.
 
 ---
 
@@ -241,6 +248,10 @@ MADAR is a research and demonstration prototype, not a production-ready parking 
 - Further integration, validation, and field testing are required before operational deployment.
 
 ---
+
+## Usage and Privacy
+
+The browser demos are simulations, not payment or vehicle-location services. Use fictional plate information only. No production deployment or official Expo affiliation is claimed. Model files and datasets may be subject to their original upstream terms; obtain permission from the relevant rights holders before redistribution or commercial use.
 
 ## Future Development
 
