@@ -2,7 +2,7 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0 ">
 <title>MADAR Mobile</title>
 <style>
 :root{--bg:#050917;--surface:#0d172b;--surface2:#121f35;--line:#263956;--cyan:#09d8f3;--green:#10c99c;--text:#f5f7fb;--muted:#93a1b8}
@@ -143,12 +143,12 @@ html[dir="rtl"] body{direction:rtl}html[dir="rtl"] .app{text-align:right}html[di
     <div class="hero">
       <div class="eyebrow" data-i18n="eyebrow">Expo Parking Intelligence</div>
       <h2 data-i18n="hero_title">Find your car in seconds.</h2>
-      <p data-i18n="hero_text">MADAR uses aerial vehicle detection to locate your vehicle and guide you directly to it.</p>
+      <p data-i18n="hero_text">Explore how MADAR could locate vehicles with aerial detection. This demo uses a fixed sample location.</p>
     </div>
     <div class="card">
       <h3 data-i18n="find_my_car">Find My Car</h3>
       <div class="label" data-i18n="license_plate">License Plate</div>
-      <input id="plateInput" class="input" value="7842 KSA" placeholder="Enter plate number">
+      <input id="plateInput" class="input" value="7842 KSA" readonly autocomplete="off" aria-label="Sample plate"><p class="small" data-i18n="demo_notice">Simulation only. Sample plate and payment data; no real location or charge.</p>
       <div style="height:10px"></div>
       <button class="btn btn-primary" onclick="startPayment()"><span data-i18n="continue_payment">Continue to Payment</span></button>
     </div>
@@ -202,32 +202,32 @@ html[dir="rtl"] body{direction:rtl}html[dir="rtl"] .app{text-align:right}html[di
     <div id="applePanel" class="pay-panel active">
       <div class="apple-box">
         <strong>Apple Pay</strong>
-        <small>Tap the button below to continue with Apple Pay.</small>
+        <small>Simulated Apple Pay — no charge.</small>
       </div>
     </div>
 
     <div id="cardPanel" class="pay-panel">
       <div class="field">
         <label data-i18n="cardholder">Cardholder Name</label>
-        <input id="cardName" type="text" placeholder="Name on card">
+        <input id="cardName" type="text" value="DEMO USER" readonly autocomplete="off">
       </div>
       <div class="field">
         <label data-i18n="card_number">Card Number</label>
-        <input id="cardNumber" type="text" inputmode="numeric" maxlength="19" placeholder="0000 0000 0000 0000">
+        <input id="cardNumber" type="text" inputmode="numeric" maxlength="19" value="0000 0000 0000 0000" readonly autocomplete="off">
       </div>
       <div class="field-row">
         <div class="field">
           <label data-i18n="expiry">Expiry</label>
-          <input id="cardExpiry" type="text" maxlength="5" placeholder="MM/YY">
+          <input id="cardExpiry" type="text" maxlength="5" value="12/30" readonly autocomplete="off">
         </div>
         <div class="field">
           <label>CVV</label>
-          <input id="cardCVV" type="password" inputmode="numeric" maxlength="3" placeholder="123">
+          <input id="cardCVV" type="password" inputmode="numeric" maxlength="3" value="000" readonly autocomplete="off">
         </div>
       </div>
     </div>
 
-    <button class="btn btn-green" onclick="pay()">Pay SAR <span id="payTotal">17.25</span></button>
+    <button class="btn btn-green" onclick="pay()">Simulate SAR <span id="payTotal">17.25</span></button>
   </div>
 </section>
 
@@ -235,8 +235,8 @@ html[dir="rtl"] body{direction:rtl}html[dir="rtl"] .app{text-align:right}html[di
   <section id="done" class="screen">
     <div class="card success">
       <div class="check">✓</div>
-      <h2>Payment Complete</h2>
-      <p class="small">Your MADAR service is confirmed.</p>
+      <h2>Demo Payment Complete</h2>
+      <p class="small">Simulation complete. No real payment was made.</p>
       <div style="height:8px"></div>
       <button class="btn btn-primary" onclick="go('result')">Back to Car Location</button>
     </div>
@@ -372,8 +372,8 @@ document.addEventListener('input', function(e){
 
 let currentLang='en';
 const translations={
- en:{tagline:'Find your car faster',eyebrow:'Expo Parking Intelligence',hero_title:'Find your car in seconds.',hero_text:'MADAR uses aerial vehicle detection to locate your vehicle and guide you directly to it.',find_my_car:'Find My Car',license_plate:'License Plate',continue_payment:'Continue to Payment',how_it_works:'How it works',how1:'1. Enter your plate number',how2:'2. Complete payment',how3:'3. MADAR detects your car and opens navigation',vehicle_located:'Vehicle located successfully',precise_location:'Precise Location',location_value:'Zone C • Aisle 4',car_aisle:'Car • Aisle 4',need_golf:'Need a Golf Cart?',golf_cart:'Golf Cart',golf_pickup:'Pickup near your current location',payment:'Payment',vehicle_detection:'Vehicle Detection',vat:'VAT (15%)',total:'Total',payment_method:'Payment Method',bank_card:'Bank Card',cardholder:'Cardholder Name',card_number:'Card Number',expiry:'Expiry',vehicle:'Vehicle',saved_plate:'Saved Plate',last_location:'Last Location',preferences:'Preferences',notifications:'Notifications',language:'Language',recent_searches:'Recent Searches',nav_home:'Home',nav_car:'My Car',nav_payment:'Payment',nav_profile:'Profile'},
- ar:{tagline:'اعثر على سيارتك بشكل أسرع',eyebrow:'ذكاء مواقف إكسبو',hero_title:'اعثر على سيارتك خلال ثوانٍ.',hero_text:'يستخدم مدار الرصد الجوي لتحديد موقع مركبتك وإرشادك إليها مباشرة.',find_my_car:'العثور على سيارتي',license_plate:'رقم اللوحة',continue_payment:'المتابعة للدفع',how_it_works:'كيف يعمل',how1:'1. أدخل رقم لوحة السيارة',how2:'2. أكمل عملية الدفع',how3:'3. يحدد مدار موقع سيارتك ويفتح لك الملاحة',vehicle_located:'تم العثور على السيارة بنجاح',precise_location:'الموقع الدقيق',location_value:'المنطقة C • الممر 4',car_aisle:'السيارة • الممر 4',need_golf:'هل تحتاج عربة جولف؟',golf_cart:'عربة جولف',golf_pickup:'الاستلام بالقرب من موقعك الحالي',payment:'الدفع',vehicle_detection:'خدمة تحديد السيارة',vat:'ضريبة القيمة المضافة (15%)',total:'الإجمالي',payment_method:'طريقة الدفع',bank_card:'بطاقة بنكية',cardholder:'اسم حامل البطاقة',card_number:'رقم البطاقة',expiry:'تاريخ الانتهاء',vehicle:'المركبة',saved_plate:'اللوحة المحفوظة',last_location:'آخر موقع',preferences:'الإعدادات',notifications:'الإشعارات',language:'اللغة',recent_searches:'عمليات البحث الأخيرة',nav_home:'الرئيسية',nav_car:'سيارتي',nav_payment:'الدفع',nav_profile:'الملف الشخصي'}};
+ en:{demo_notice:'Simulation only. Sample plate and payment data; no real location or charge.',tagline:'Find your car faster',eyebrow:'Expo Parking Intelligence',hero_title:'Find your car in seconds.',hero_text:'Explore how MADAR could locate vehicles with aerial detection. This demo uses a fixed sample location.',find_my_car:'Find My Car',license_plate:'License Plate',continue_payment:'Continue to Payment',how_it_works:'How it works',how1:'1. Enter your plate number',how2:'2. Complete payment',how3:'3. MADAR detects your car and opens navigation',vehicle_located:'Vehicle located successfully',precise_location:'Precise Location',location_value:'Zone C • Aisle 4',car_aisle:'Car • Aisle 4',need_golf:'Need a Golf Cart?',golf_cart:'Golf Cart',golf_pickup:'Pickup near your current location',payment:'Payment',vehicle_detection:'Vehicle Detection',vat:'VAT (15%)',total:'Total',payment_method:'Payment Method',bank_card:'Bank Card',cardholder:'Cardholder Name',card_number:'Card Number',expiry:'Expiry',vehicle:'Vehicle',saved_plate:'Saved Plate',last_location:'Last Location',preferences:'Preferences',notifications:'Notifications',language:'Language',recent_searches:'Recent Searches',nav_home:'Home',nav_car:'My Car',nav_payment:'Payment',nav_profile:'Profile'},
+ ar:{demo_notice:'محاكاة فقط. بيانات لوحة ودفع تجريبية؛ لا يوجد تحديد موقع أو خصم حقيقي.',tagline:'اعثر على سيارتك بشكل أسرع',eyebrow:'ذكاء مواقف إكسبو',hero_title:'اعثر على سيارتك خلال ثوانٍ.',hero_text:'استكشف كيف يمكن لمدار تحديد موقع المركبات بالرصد الجوي. يعرض هذا النموذج موقعاً تجريبياً ثابتاً.',find_my_car:'العثور على سيارتي',license_plate:'رقم اللوحة',continue_payment:'المتابعة للدفع',how_it_works:'كيف يعمل',how1:'1. أدخل رقم لوحة السيارة',how2:'2. أكمل عملية الدفع',how3:'3. يحدد مدار موقع سيارتك ويفتح لك الملاحة',vehicle_located:'تم العثور على السيارة بنجاح',precise_location:'الموقع الدقيق',location_value:'المنطقة C • الممر 4',car_aisle:'السيارة • الممر 4',need_golf:'هل تحتاج عربة جولف؟',golf_cart:'عربة جولف',golf_pickup:'الاستلام بالقرب من موقعك الحالي',payment:'الدفع',vehicle_detection:'خدمة تحديد السيارة',vat:'ضريبة القيمة المضافة (15%)',total:'الإجمالي',payment_method:'طريقة الدفع',bank_card:'بطاقة بنكية',cardholder:'اسم حامل البطاقة',card_number:'رقم البطاقة',expiry:'تاريخ الانتهاء',vehicle:'المركبة',saved_plate:'اللوحة المحفوظة',last_location:'آخر موقع',preferences:'الإعدادات',notifications:'الإشعارات',language:'اللغة',recent_searches:'عمليات البحث الأخيرة',nav_home:'الرئيسية',nav_car:'سيارتي',nav_payment:'الدفع',nav_profile:'الملف الشخصي'}};
 function setLanguage(lang){currentLang=lang;document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.dataset.i18n;if(translations[lang][k])el.textContent=translations[lang][k]});const b=document.querySelector('.lang');if(b)b.textContent=lang==='en'?'العربية':'English'}
 function toggleLang(){setLanguage(currentLang==='en'?'ar':'en')}
 
